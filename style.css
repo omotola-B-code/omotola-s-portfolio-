@@ -1,0 +1,159 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #fff0f5;
+    font-family: Arial, sans-serif;
+    padding: 10px;
+}
+
+h1 {
+    color: purple;
+    text-align: center;
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+h2 {
+    color: #A83268;
+    margin-bottom: 15px;
+}
+
+p {
+    color: #4A2638;
+    font-size: 16px;
+    line-height: 2;
+    margin-bottom: 20px;
+}
+
+/* About Me section */
+.about_section {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    width: 80%;
+    max-width: 600px;
+    margin: 20px auto;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    transition: 0.3s ease;
+}
+
+.about_section:hover {
+    background-color: #FFF0F5;
+}
+
+/* Interests section */
+.interests_section {
+    background-color: #FCE4EC;
+    padding: 20px;
+    border-radius: 10px;
+    width: 80%;
+    max-width: 600px;
+    margin: 20px auto;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    transition: 0.3s ease;
+}
+
+.interests_section:hover {
+    background-color: #FFF0F5;
+}
+
+#interestList {
+    line-height: 1.8;
+    padding-left: 25px;
+}
+
+#interestList li {
+    margin-bottom: 8px;
+}
+
+/* Goals section */
+.goals-box {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    width: 80%;
+    max-width: 600px;
+    margin: 20px auto;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    transition: 0.3s ease;
+}
+
+.goals-box:hover {
+    background-color: #FFF0F5;
+}
+
+/* Contact section */
+.contact-box {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    width: 80%;
+    max-width: 600px;
+    margin: 20px auto;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    transition: 0.3s ease;
+}
+
+.contact-box:hover {
+    background-color: #FFF0F5;
+}
+
+.contact-box a {
+    color: #8E245A;
+    text-decoration: underline;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.contact-box a:hover {
+    color: #D63384;
+}
+
+.contact-links {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    align-items: center;
+}
+
+/* Buttons */
+#learnMoreBtn,
+#welcomeBtn {
+    background-color: #8E245A;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s ease;
+    margin: 5px;
+}
+
+#learnMoreBtn:hover,
+#welcomeBtn:hover {
+    background-color: #D63384;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 600px) {
+    .about_section,
+    .interests_section,
+    .goals-box,
+    .contact-box {
+        width: 90%;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    p {
+        font-size: 16px;
+    }
+}
+
+   
